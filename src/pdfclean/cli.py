@@ -15,6 +15,7 @@ from pdfclean.pdf.document import PDFDocument
 from pdfclean.validator.pdf_validator import PDFValidator
 from pdfclean.cleaner.pdf_cleaner import PDFCleaner
 
+from pdfclean.space.progress import space_progress
 from pdfclean.space.space_engine import SpaceEngine
 
 from pdfclean.detector.title import TitleDetector
@@ -179,10 +180,8 @@ def space(
 
         engine = SpaceEngine()
 
-        engine.apply(
-            document,
-            output,
-        )
+        with space_progress(document.page_count) as progress:
+            engine.apply(document, output, progress=progress)
 
     console.print()
 

@@ -29,6 +29,19 @@ class AppConfig:
 
     debug: bool = False
 
+    # Commande space : les espaces d'une même page du PDF d'origine sont
+    # conservés jusqu'à ce nombre de lignes vides ; un espace plus grand est
+    # réduit à ce nombre de lignes.
+    space_max_blank_lines: float = 4.0
+
+    # Commande space : nombre minimal de lignes vides sous chaque cadre,
+    # ou sous la ligne de texte qui dépasse du cadre. 0 : aucun minimum.
+    space_lines_after_frame: float = 1.0
+
+    # Commande space : nombre minimal de lignes vides au-dessus de chaque
+    # titre, sauf en haut de page. 0 : aucun minimum.
+    space_lines_before_title: float = 1.0
+
     @property
     def output_extension(self) -> str:
         """

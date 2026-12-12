@@ -61,3 +61,13 @@ def test_extract_closed_document(tmp_path: Path) -> None:
         assert False
     except Exception:
         assert True
+
+
+def test_icon_span_is_not_counted_as_text() -> None:
+    from pdfclean.pdf.extractor import _is_icon_text
+
+    assert _is_icon_text("")
+    assert _is_icon_text("  ")
+    assert not _is_icon_text("Petite parenthèse")
+    assert not _is_icon_text("Introduction")
+    assert not _is_icon_text("   ")

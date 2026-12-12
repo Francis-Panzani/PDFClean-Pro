@@ -11,6 +11,22 @@ import fitz
 from pdfclean.pdf.text_block import TextBlock
 
 
+def _is_icon_text(text: str) -> bool:
+    """Return True for a span made only of private-use characters.
+
+    Icon fonts (for example "portailENI", U+E926 at the start of the
+    "note" boxes) draw a large pictogram before normal-sized text. Its
+    size must not make the paragraph look like a title.
+    """
+
+    characters = [character for character in text if not character.isspace()]
+    return bool(characters) and all(
+        0xE000 <= ord(character) <= 0xF8FF
+        or 0xF0000 <= ord(character) <= 0x10FFFD
+        for character in characters
+    )
+
+
 class TextExtractor:
     """
     Extract text blocks from a PDF document.
@@ -94,7 +110,10 @@ class TextExtractor:
                             "size"
                         )
 
-                        if size is not None:
+                        # Icons are not text: their size is ignored.
+                        if size is not None and not _is_icon_text(
+                            span_text
+                        ):
                             font_sizes.append(
                                 float(size)
                             )
