@@ -1,0 +1,260 @@
+                                                                                                            Pauline PAOUR
+
+
+
+
+SQL Server 2022
+Apprendre à administrer un serveur de base de données
+
+
+Ce livre s’adresse à toute personne désireuse d’apprendre à administrer un serveur de base de données
+SQL Server 2022 administrateur de base de données mais aussi développeur.
+
+
+Il présente les différents éléments nécessaires à cette administration ainsi que l’ensemble des
+manipulations à réaliser par l’administrateur, depuis l’installation jusqu’aux opérations de sauvegarde et
+de restauration, en passant par la gestion de l’espace disque, la gestion des utilisateurs, la gestion de
+la réplication.
+
+
+Les différents outils permettant l’optimisation du serveur sont présentés, tels que l’analyseur de
+
+
+
+
+                  © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                         -1-
+                                                                                                     Pauline PAOUR
+
+
+
+
+performances, SQL Profiler et l’assistant de paramétrage de base de données.
+
+
+Les différentes opérations sont réalisées depuis SQL Server Management Studio et en Transact SQL.
+
+
+Des exercices avec leurs corrigés sont proposés au lecteur pour une mise en pratique immédiate des
+concepts présentés. Des éléments complémentaires sont en téléchargement sur cette page.
+
+
+
+
+   Auteur(s)
+
+      Jacques POIRIER
+      Certifié Microsoft Certified Trainer (MCT) sur Windows et sur SQL Server depuis la version
+      6.5, Jacques POIRIER est formateur et Consultant chez ENI Service depuis plus de 20 ans et
+      DBA du groupe ENI depuis 2020. Au quotidien, il dispense des formations dans les
+
+
+
+
+                © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                    -2-
+                                                                                                       Pauline PAOUR
+
+
+
+
+   domaines des systèmes et des réseaux, des bases de données avec SQL Server ainsi que de la
+   Business Intelligence (avec SSIS, SSAS et SSRS). Il accompagne des stagiaires dans leur montée
+   en compétences depuis de nombreuses années et assiste également les clients sur des besoins
+   d’audit et/ou d’optimisation de serveurs SQL Server. Il gère également l’ensemble des serveurs de
+   bases de données du groupe ENI. Cette expérience, couplée à une parfaite connaissance des
+   produits, confère à son discours pédagogique une clarté et une pertinence qui profitent à tous.
+
+
+
+
+Réf. ENI : RI22SQLA | ISBN : 9782409039744
+
+
+
+
+                © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                      -3-
+                                                                                                         Pauline PAOUR
+
+
+
+
+Introduction
+Cet ouvrage présente l’administration de SQL Server et, plus particulièrement, offre une introduction
+précise aux différents concepts d’administration d’une base de données.
+
+Les actions nécessaires à la réalisation des tâches d’administration quotidiennes sont étudiées en termes
+de concept, puis l’implémentation de la fonctionnalité telle qu’elle est mise en place dans SQL Server est
+détaillée. Dans le cadre des opérations les plus fréquentes, le choix est fait de présenter les manipulations
+au travers de l’interface graphique SQL Server Management Studio, mais aussi les instructions Transact
+SQL associées. Dans le cadre d’opérations ponctuelles, seul le mode opératoire via l’interface graphique
+est proposé.
+
+Ce livre s’adresse particulièrement à toute personne désirant appréhender l’administration de bases de
+données au travers de SQL Server. Il n’est pas nécessaire d’avoir des compétences relatives à
+
+
+
+
+                 © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                       -1-
+                                                                                                          Pauline PAOUR
+
+
+
+
+l’administration de bases de données avant d’aborder ce livre.
+
+Pour exploiter parfaitement les différentes instructions présentes dans cet ouvrage, une connaissance du
+Transact SQL et donc du langage SQL est souhaitable. Cette connaissance du Transact SQL permettra au
+lecteur de mieux comprendre et exploiter les différentes instructions Transact SQL présentées tout au
+long de ce livre. D’autre part, cette connaissance permettra également de mieux comprendre comment
+peuvent être utilisées les données et, bien entendu, de faire les bons choix en termes d’administration. Il
+faut donc bien savoir comment sont utilisées les données présentes dans la base pour les administrer au
+mieux.
+
+Après avoir détaillé les choix possibles lors de l’installation, les possibilités offertes en termes de
+stockage, de sécurité, de sauvegarde, de restauration, de tolérances de pannes et de répartition des
+données sont présentées. Par la suite, un chapitre ouvre des pistes vers l’optimisation du serveur.
+
+
+
+
+                  © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                       -2-
+                                                                                                       Pauline PAOUR
+
+
+
+
+Présentation de SQL Server
+Le but de ce chapitre est de présenter SQL Server dans sa globalité et d’acquérir un aperçu de SQL Server
+dans son ensemble, à savoir :
+
+           Comprendre la notion de SGBDR et le mode de fonctionnement client/serveur.
+
+           Présenter les composants de SQL Server et les plates-formes d’exécution.
+
+           Présenter l’architecture d’administration et de programmation.
+
+           Présenter la notion de base de données et les bases installées sur le serveur SQL.
+
+
+SQL Server est un SGBDR (système de gestion de base de données relationnelle) entièrement intégré à
+Windows, ce qui autorise de nombreuses simplifications au niveau de l’administration, tout en offrant un
+maximum de possibilités.
+
+
+
+
+1. Qu’est-ce qu’un SGBDR ?
+
+SQL Server est un système de gestion de base de données relationnelle (SGBDR), ce qui lui confère une
+très grande capacité à gérer les données tout en conservant leur intégrité et leur cohérence.
+
+SQL Server est chargé :
+
+           de stocker les données,
+
+           de vérifier les contraintes d’intégrité définies,
+
+           de garantir la cohérence des données qu’il stocke, même en cas de panne (arrêt brutal) du
+           système,
+
+           d’assurer les relations entre les données définies par les utilisateurs.
+
+
+Ce produit est complètement intégré à Windows et ce à plusieurs niveaux :
+
+           Observateur d’événements : le journal des applications est utilisé pour consigner les erreurs
+           générées par SQL Server. La gestion des erreurs est centralisée par Windows, ce qui facilite le
+           diagnostic.
+
+
+
+
+                 © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                     -1-
+                                                                                                            Pauline PAOUR
+
+
+
+
+          Analyseur de performances : par l’ajout de nouveaux compteurs, il est facile de détecter les
+          goulots d’étranglement et de mieux réagir, pour éviter ces problèmes. On utilise toute la
+          puissance de l’Analyseur de performances, et il est possible au sein du même outil de poser
+          des compteurs sur SQL Server et sur Windows et ainsi d’être à même de détecter le vrai
+          problème.
+
+          Traitements parallèles : SQL Server est capable de tirer profit des architectures
+          mutiprocesseurs. Chaque instance SQL Server dispose de son propre processus d’exécution et
+          des threads Windows ou bien des fibres (si l’option est activée) sont exécutés afin d’exploiter
+          au mieux l’architecture matérielle disponible. Chaque instance SQL Server exécute toujours
+          plusieurs threads Windows. Pour prendre en charge tous les processeurs présents sur le
+          système, le paramètre de configuration max degree of parallelism doit conserver la valeur 0. Il
+          s’agit de la valeur par défaut. Pour empêcher la génération de plan d’exécution parallèle, il suffit
+          d’affecter la valeur 1 à ce paramètre. Enfin en lui affectant une valeur comprise entre 2 et le
+          nombre de processeurs, il est possible de limiter le degré de parallélisme. La valeur maximale
+          supportée par ce paramètre est 64.
+
+          Sécurité : SQL Server est capable de s’appuyer intégralement sur la sécurité gérée par
+          Windows, afin de permettre aux utilisateurs finaux de ne posséder qu’un nom d’utilisateur et un
+          seul mot de passe. Néanmoins SQL Server gère son propre système de sécurité pour tous les
+          clients non Microsoft.
+
+          Les services Windows sont mis à contribution pour exécuter les composants logiciels
+          correspondant au serveur. La gestion du serveur (arrêt, démarrage et suspension) est facilitée
+          et il est possible de profiter de toutes les fonctionnalités associées aux services de Windows
+          (démarrage automatique, exécution dans le contexte d’un compte d’utilisateur du domaine...).
+
+          Active Directory : les serveurs SQL et leurs propriétés sont automatiquement enregistrés dans
+          le service d’annuaire Active Directory. Il est ainsi possible d’effectuer des recherches dans
+          Active Directory pour localiser les instances SQL Server qui fonctionnent.
+
+
+SQL Server peut gérer deux types de bases de données différentes :
+
+          Les bases OLTP (OnLine Transactional Processing) qui correspondent à des bases utilisées par
+          les applications courantes des utilisateurs (ERP, CRM...). Les données sont en lecture/écriture.
+
+          Les bases OLAP (OnLine Analytical Processing) qui contiennent des données
+
+
+
+
+                © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                           -2-
+                                                                                                               Pauline PAOUR
+
+
+
+
+           agrégées sous forme de cube multidimensionnel dans un but d’aide à la décision, par exemple.
+           Les données contenues dans des bases OLAP sont rechargées régulièrement à partir de
+           données contenues dans une base OLTP. Ce type de bases est géré par le service SSAS (SQL
+           Server Analysis Service), qui ne fait pas l’objet de cet ouvrage.
+
+
+
+
+2. Mode de fonctionnement client/serveur
+
+Toutes les applications qui utilisent SQL Server pour gérer les données, s’appuient sur une architecture
+client/serveur. L’application cliente est chargée de la mise en place de l’interface utilisateur. Cette
+application s’exécute généralement sur plusieurs postes clients simultanément. Le serveur, quant à lui, est
+chargé de la gestion des données, et répartit les ressources du serveur entre les différentes demandes
+(requêtes) des clients. Les règles de gestion de l’entreprise se répartissent entre le client et le serveur.
+
+
+
+
+Mode de fonctionnement client/serveur
+
+On peut distinguer trois cas :
+
+           Les règles sont entièrement implémentées sur le client, appelé alors client lourd. Cette solution
+           permet de libérer des ressources au niveau du serveur, mais les problèmes de mise à jour des
+           clients et de développement d’autres applications se posent.
+
+           Les règles sont entièrement définies sur le serveur, le client est alors un client léger. Cette
+           solution permet d’obtenir des clients qui possèdent peu de
+
+
+
+
+                  © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                            -3-
+

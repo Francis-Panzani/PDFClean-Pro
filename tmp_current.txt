@@ -1,0 +1,2383 @@
+Apprendre à administrer un serveur de base de données
+Apprendre à administrer un serveur de base de données
+SQL Server
+Apprendre      2022un serveur de base de données
+          à administrer
+                                                                                                                                   Pauline PAOUR
+SQL Server 2022
+performances, SQL Profiler et l’assistant de paramétrage de base de données.
+Ce livre s’adresse à toute personne désireuse d’apprendre à administrer un serveur de base de données
+SQL   Server  2022      administrateur     de désireuse
+                                               base de  données       maisàaussi    développeur   ..
+                                                                                                                                   Pauline PAOUR
+Ce livre  s’adresse      à toute personne                  d’apprendre       administrer    un serveur       de base de données
+Apprendre à administrer un serveur de base de données
+performances      , SQL    Profiler et l’assistant   de paramétrage       de    base  de données
+Les différentes opérations sont réalisées depuis SQL Server Management Studio et en Transact SQL. Pauline PAOUR
+SQL   Server
+Ce livre      2022 administrateur
+          s’adresse      à toute personne  de désireuse
+                                               base de données
+                                                           d’apprendremaisàaussi    développeur
+                                                                             administrer          .
+                                                                                            un serveur       de base de données
+Apprendre à administrer un serveur de base de données
+Il
+Les
+SQL
+   présente
+      Server
+             les
+      différentes
+              2022
+                   différents
+                     opérations éléments
+                                  sont
+                        administrateur     de
+                                             nécessaires
+                                         réalisées
+                                               base depuis
+                                                    de
+                                                            à cette
+                                                              SQL
+                                                        données
+                                                                      administration
+                                                                     Server
+                                                                      mais   Management
+                                                                           aussi
+Des exercices avec leurs corrigés sont proposés au lecteur pour une mise en pratique
+                                                                                         ainsi que
+                                                                                              Studio
+                                                                                    développeur   .
+                                                                                                      l’ensemble
+                                                                                                         et           des SQL.
+                                                                                                             en Transact
+                                                                                                                immédiate    des
+manipulations       à réaliser par
+Il présente les différents          l’administrateur,
+                                éléments     nécessairesdepuis    l’installation
+                                                            à cette   administrationjusqu’aux  opérations
+                                                                                         ainsi que    l’ensemblede sauvegarde
+                                                                                                                      des         et
+concepts présentés. Des éléments complémentaires sont en téléchargement sur cette page.                                            Pauline PAOUR
+de  restauration
+manipulations
+Des   exercices      , en passant
+                    à réaliser
+                   avec    leurspar par  la  gestion
+                                    l’administrateur,
+                                 corrigés            de  l’espace
+                                                        depuis
+                                             sont proposés            disque
+                                                               aul’lecteur    , la
+                                                                     installation  gestion
+                                                                             pour jusqu’aux
+                                                                                    une misedes utilisateurs
+                                                                                               opérations
+                                                                                               en  pratique     de, la gestion
+                                                                                                                     sauvegarde
+                                                                                                                immédiate      de
+                                                                                                                             des et
+Il présente  les   différents   éléments     nécessaires    à cette   administration     ainsi que
+Ce livre s’adresse à toute personne désireuse d’apprendre à administrer un serveur de base de données l’ensemble      des
+la
+de réplication
+    restauration
+concepts        . , en passant
+            présentés.      Despar  par
+                                 élémentsla gestion  de paramétrage
+                                                         l’espace
+                                              complémentaires         disque
+                                                                     sont en ,téléchargement
+                                                                                la gestion  desopérations
+                                                                                                utilisateurs
+                                                                                                  sur cettede     , la
+                                                                                                                 page. gestion deet
+performances
+manipulations
+SQL Server 2022   ,àSQL    Profiler
+                       réaliser     et l’assistant
+                                    l’administrateur,
+                        administrateur     de base dede depuis
+                                                        données       maisde
+                                                                  l’installation
+                                                                           aussibase  de données
+                                                                                    jusqu’aux
+                                                                                    développeur   ..                 sauvegarde
+la
+Ceréplication   . , enàpassant
+    livre s’adresse
+de  restauration
+performances      , SQL toute    personne
+                           Profiler par       désireuse
+                                         la gestion
+                                    et l’assistant       l’d’apprendre
+                                                     de paramétrage
+                                                     de    espace disque  à
+                                                                          deadministrer
+                                                                              ,base
+                                                                                la gestion  un
+                                                                                            desserveur
+                                                                                      de donnéesutilisateurs
+                                                                                                    .        de base   de données
+                                                                                                                  , la gestion de
+                                                                                                                                   Pauline PAOUR
+Les différents outils permettant l’optimisation du serveur sont présentés, tels que l’analyseur de
+Les
+SQL
+la    différentes
+      Server
+   réplication2022
+                .    opérations   sont
+                        administrateur
+Il présente les ,différents     éléments réalisées
+                                           de  base depuis
+                                                    de
+                                             nécessaires      SQL
+                                                        données      Server
+                                                                      mais   Management
+                                                                           aussi
+                                                            à cette administration            Studio
+                                                                                    développeur   .      et  en Transact    SQL.
+performances        SQL Profiler    et l’assistant   de paramétrage       de base de ainsi     que. l’ensemble des
+                                                                                         données
+Les différents outils permettant l’optimisation du serveur sont présentés, tels que l’analyseur de
+Les   différentesàopérations
+manipulations          réaliser parsont  réalisées depuis
+                                    l’administrateur,   depuisSQLl’installation
+                                                                     Server Management
+                                                                                    jusqu’auxStudio
+                                                                                               opérationset en de
+                                                                                                                Transact    SQL. et
+                                                                                                                     sauvegarde
+Des
+Il
+Les   exercices
+   présente  les   avec    leurs
+                   différents    corrigés
+                                éléments     sont proposés
+                                             nécessaires    à  au
+                                                              cettelecteur   pour
+                                                                      administrationune  mise
+                                                                                         ainsi en
+                                                                                               que pratique
+                                                                                                      l’ensembleimmédiate
+                                                                                                                      des    des
+de
+    Auteur(s)
+      différents
+Lesrestauration
+concepts
+Des
+                  outils
+            présentés.
+manipulations
+                            permettant
+      différentes ,opérations
+                       en passantsont
+                            Des  éléments
+                                          l’optimisation
+                                    par réalisées
+                                         la gestiondepuis   du
+                                              complémentaires
+                                                               serveur
+                                                     de l’espace
+                                                                     sont
+                                                                         sont
+                                                                          en
+                                                                                 présentés,
+                                                                      disqueManagement
+                                                              SQL Server
+                                                                               téléchargement
+                                                                                             tels
+                                                                              , la gestion des    que
+                                                                                                  sur
+      exercices. avec leurs corrigés sont proposés au lecteur pour une mise en pratique immédiate des et
+la réplication      à  réaliser par l’administrateur,   depuis    l’ installation   jusqu’aux  opérations
+                                                                                                          l’
+                                                                                                utilisateurs
+                                                                                              Studio
+                                                                                                            analyseur
+                                                                                                         et en Transact
+                                                                                                         cette   page.
+                                                                                                                de
+                                                                                                                         de
+                                                                                                                  , la gestion de
+                                                                                                                            SQL.
+                                                                                                                     sauvegarde
+de
+Des
+la
+    Auteur(s)
+    restauration
+concepts
+      exercices
+   réplication  .
+                     , en passant
+            présentés.
+                   avec leurs
+                                    par la gestion
+                            Des éléments
+                                 corrigés sont
+                                                     de l’espacesont
+                                              complémentaires
+                                                  proposés au lecteur
+                                                                      disque  ,téléchargement
+                                                                          enpourla gestion des utilisateurs
+                                                                                    une mise en sur
+                                                                                                                  , la gestion de
+                                                                                                         cette immédiate
+                                                                                                   pratique      page.       des
+Les différents
+concepts          outils permettant
+            présentés.      Des éléments  l’optimisation    du serveur
+                                              complémentaires        sontsont    présentés, tels sur
+                                                                          en téléchargement       quecettel’analyseur
+                                                                                                                 page. de
+       Jacques POIRIER
+Lesdomaines
+   différents des   systèmes
+                outils        et des
+                       permettant     réseaux, des
+                                   l’optimisation dubases de sont
+                                                     serveur données  avec SQL
+                                                                  présentés, telsServer ainsi que de la
+                                                                                 que l’analyseur
+       Jacques
+       Certifié Microsoft POIRIER
+                           Certified Trainer (MCT) sur Windows et sur SQL Server depuis la version
+   Business Intelligence (avec SSIS, SSAS et SSRS). Il accompagne des stagiaires dans leur montée
+       6.5, Jacques POIRIER est formateur et Consultant chez ENI Service depuis plus de 20 ans et
+    Auteur(s)
+    en compétences
+       Certifié
+       DBA du Microsoft
+    d’audit
+                       depuis
+                groupe ENI
+            et/ou
+                               de nombreuses
+                           Certified TrainerAu
+                             depuis 2020.
+                  d’optimisation   de serveurs
+                                               années
+                                             (MCT)  sur et
+                                               quotidien,
+                                               SQL  Server.
+                                                            assiste et
+                                                        Windows
+                                                           il dispense
+                                                              Il gère
+                                                                      également
+                                                                        sur
+                                                                         desSQL
+                                                                                 les clients
+                                                                                 Server
+                                                                             formations
+                                                                      également
+                                                                                             surla
+                                                                                         depuis
+                                                                                          dans les
+                                                                                  l’ensemble  des
+                                                                                                  des  besoins
+                                                                                                    version
+                                                                                                    serveurs   de
+    Auteur(s)
+       6.5, Jacques
+    domaines
+    bases
+       DBA dedu
+    Business
+              données
+                      POIRIERetest
+               des systèmes
+                groupe du
+              Intelligence
+                           groupe
+                         ENI(avec
+                             depuis
+                                    formateur
+                                  des réseaux, et
+                                    ENI. Cette
+                                     2020.
+                                  SSIS,
+                                               desConsultant
+                                                    bases de chez
+                                               expérience,il couplée
+                                           Au et
+                                        SSAS   quotidien,
+                                                                       ENI avec
+                                                                 données
+                                                              dispenseàdes
+                                                  SSRS). Il accompagne
+                                                                           Service
+                                                                                SQL depuis
+                                                                         uneformations
+                                                                                           plus
+                                                                                      Server     deque
+                                                                                             ainsi
+                                                                              parfaite connaissance
+                                                                            des stagiairesdans
+                                                                                            dans
+                                                                                                     20 ans
+                                                                                                         de laet
+                                                                                                        des
+                                                                                                lesleur montée
+    Auteur(s)
+    produits, confère à son discours pédagogique une clarté et une pertinence qui profitent à tous.
+     Jacques POIRIER
+    en compétences depuis de nombreuses années et assiste également les clients sur des besoins
+    d’audit et/ou d’optimisation de serveurs SQL Server. Il gère également l’ensemble des serveurs de
+       Jacques POIRIER
+       Certifié
+    bases       Microsoft
+           de données   du Certified Trainer
+                           groupe ENI.       (MCT)
+                                         Cette     sur Windows
+                                               expérience,       etàsur
+                                                           couplée   uneSQL Serverconnaissance
+                                                                         parfaite  depuis la version
+                                                                                                des
+       Jacques
+       6.5, Jacques
+    produits, confère
+       Certifié Microsoft POIRIER
+                     POIRIER
+                      à son   est formateur
+                            discours
+                          Certified           et Consultant
+                                      pédagogique
+                                    Trainer (MCT)   une
+                                                   sur      chez
+                                                        clarté
+                                                       Windows    ENI
+                                                                    surService
+                                                               etetune         depuis
+                                                                       pertinence
+                                                                        SQL Serverqui plus de
+                                                                                      profitent
+                                                                                   depuis      20 ans et
+                                                                                                à tous.
+                                                                                            la version
+Réf. ENIDBA
+         : RI22SQLA  | ISBN
+             du groupe      : 9782409039744
+                        ENI depuis  2020. Au quotidien, il dispense  des formations  dans
+       6.5, Jacques
+       Certifié      POIRIER
+                Microsoft      est formateur
+                          Certified           et Consultant
+                                    Trainer (MCT)            chezetENI
+                                                   sur Windows      surService depuis
+                                                                        SQL Server    plusles
+                                                                                   depuis  de 20 ans et
+                                                                                           la version
+       DBA   du groupe
+       6.5, Jacques     ENI depuis
+                     POIRIER        2020. Au quotidien,
+                               est formateur            il dispense
+                                              et Consultant  chez ENIdes formations
+                                                                       Service depuisdans
+                                                                                      plusles
+                                                                                           de 20 ans et
+       DBA du groupe ENI depuis 2020. Au quotidien, il dispense des formations dans les
+Réf. ENI : RI22SQLA | ISBN : 9782409039744
+
+
+
+
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -1-
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -1-
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -1-
+
+
+
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -1-
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -2-
+
+                     ©
+                     © Editions
+                       Editions ENI
+                                ENI -- Tous
+                                       Tous droits
+                                            droits réservés
+                                                   réservés -- Copie
+                                                               Copie personnelle
+                                                                     personnelle de
+                                                                                 de Pauline
+                                                                                    Pauline PAOUR
+                                                                                            PAOUR                                          -- 12 --
+
+
+
+
+                     © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                            -2-
+Introduction
+Introduction
+Introduction
+Cet ouvrage présente l’administration de SQL Server et, plus particulièrement, offre une introduction
+Introduction
+Cet ouvrage
+précise     présente l’administration
+        aux différents                de SQL Server
+                       concepts d’administration     et,base
+                                                 d’une   plus de
+                                                              particulièrement,
+                                                                 données.       offre une introduction
+Cet ouvrage
+précise     présente l’administration
+        aux différents                    de SQL Server
+                        concepts d’administration        et,base
+                                                     d’une    plus de
+                                                                   particulièrement,
+                                                                      données.        offre une introduction
+Les actions nécessaires   à la réalisation  des tâches  d’administration
+précise aux différents concepts d’administration d’une base de données.      quotidiennes sont étudiées en termes
+Cetconcept,
+Les
+de  ouvrage présente
+    actions puis
+            nécessairesl’administration
+                                     de ladefonctionnalité
+                          à la réalisation
+                  l’implémentation            SQL
+                                            des   Serverd’administration
+                                                tâches   et,telle
+                                                              plusqu’elle
+                                                                   particulièrement,
+                                                                              mise en offre
+                                                                          estquotidiennes   une
+                                                                                          sont
+                                                                                      place     introduction
+                                                                                                étudiées
+                                                                                             dans        en termes
+                                                                                                  SQL Server  est
+                                                                                                               Pauline PAOUR
+précise
+de      aux
+Lesconcept,
+    actions
+détaillée.    différents
+              nécessaires
+           Dans
+              puis         concepts
+                   lel’implémentation
+                      cadre           d’administration
+                              à laopérations
+                             des   réalisation  desplus
+                                         de la les  tâchesd’une
+                                                            d’administration
+                                                        fréquentes,
+                                                fonctionnalité  basequ’elle
+                                                               telle lede données.
+                                                                         choix  quotidiennes
+                                                                               est
+                                                                             est   fait en
+                                                                                 mise   de placesont
+                                                                                           présenter
+                                                                                                  dansétudiées
+                                                                                                       les     en termes
+                                                                                                           manipulations
+                                                                                                         SQL Server est
+                                                                                                                     Pauline PAOUR
+détaillée.
+de concept,
+au traversDans
+            depuis lel’implémentation
+                      cadre des
+                l’interface       opérations
+                             graphique   de
+                                         SQL   les plusManagement
+                                            la Server   fréquentes,
+                                                fonctionnalité       le  choix
+                                                               telle qu’elle
+                                                                      Studio,  est
+                                                                             est
+                                                                               maisfait
+                                                                                 mise   de place
+                                                                                        en
+                                                                                     aussi présenter
+                                                                                                  dansles  manipulations
+                                                                                                         SQL
+                                                                                            les instructions Server est
+                                                                                                              Transact
+                                                                                                                     Pauline PAOUR
+Les actions
+détaillée.
+SQL
+au          denécessaires
+           Dans
+     associées.
+   travers         le cadre
+                    Dans      à laopérations
+                          le des
+                l’interface  cadre réalisation
+                             graphique          desplus
+                                               les
+                                    d’opérations
+                                         SQL Server tâches  d’administration
+                                                        fréquentes,
+                                                   ponctuelles,
+                                                       Managementseullelechoix
+                                                                      Studio,   quotidiennes
+                                                                               est
+                                                                          modemais fait      viasont
+                                                                                        de présenter
+                                                                                opératoire
+                                                                                     aussi  les       étudiées en termes
+                                                                                                       les manipulations
+                                                                                                 l’interface
+                                                                                                instructions graphique
+                                                                                                              Transact
+de
+au concept,
+SQL
+est   associées.
+    travers
+     proposé.depuis  l’implémentation
+                    Dans
+                l’interfacele cadre      de    la Server
+                                    d’opérations
+                              graphique   SQL      fonctionnalité
+                                                       ponctuelles,telle
+                                                          Management seulqu’elle est
+                                                                           le mode
+                                                                           Studio,   mise  en place
+                                                                                    opératoire
+                                                                                   mais aussi        dans SQL graphique
+                                                                                                viainstructions
+                                                                                               les  l’interface  Server  est
+                                                                                                                  Transact
+détaillée.
+SQLproposé.
+est         Dans le
+      associées.      cadre
+                    Dans   le des opérations
+                              cadre d’opérations  les plus  fréquentes,
+                                                       ponctuelles,  seullelechoix
+                                                                              modeest fait de présenter
+                                                                                    opératoire            les manipulations
+                                                                                                via l’interface  graphique
+l’administration
+au
+Ce  travers
+    livre    de
+          s’adresse de  bases
+                l’interface     de données
+                              graphique
+                       particulièrement   SQL
+                                          à     avant
+                                                  Server
+                                              toute     d’aborder
+                                                      personne     ce
+                                                          Management   livre.
+                                                                 désirant  Studio, mais
+                                                                             appréhenderaussi  les instructions
+                                                                                          l’administration   de   Transact
+                                                                                                                 bases  de
+est proposé.
+l’administration
+SQLlivre
+Ce    associées.
+données   s’adresse de
+                    Dans
+           au travers   bases
+                         deleSQLde
+                              cadredonnées
+                                    d’opérations
+                       particulièrement
+                                 Server.        avant
+                                          Ilà n’est
+                                              toutepas  d’aborder
+                                                       ponctuelles,
+                                                      personne     ce  livre.
+                                                                     seul
+                                                                 désirant
+                                                          nécessaire       leappréhender
+                                                                              mode
+                                                                        d’avoir des opératoire  via relatives
+                                                                                                    l’interface
+                                                                                          l’administration
+                                                                                    compétences                  graphique
+                                                                                                             deà bases  de
+Pour   exploiter parfaitement
+l’administration    de  bases   deles différentes
+                                   données      avant instructions
+                                                        d’aborder   présentes
+                                                                   ce  livre.    dans cet ouvrage, une connaissance du
+estlivre
+Ce   proposé.
+données   s’adresse
+           au traversparticulièrement
+                         de SQL Server. Ilà n’est
+                                              toutepaspersonne   désirant
+                                                          nécessaire         appréhender
+                                                                        d’avoir           l’administration
+                                                                                des compétences     relativesdeà bases de
+Transact    SQL et
+Pour exploiter      donc du langage
+                  parfaitement           SQL est souhaitable.
+                                  les différentes     instructions Cette    connaissance
+                                                                    présentes               du Transact
+                                                                                 dans cet ouvrage,    uneSQL   permettra du
+                                                                                                          connaissance     au
+données au travers de SQL Server. Il n’est pas nécessaire d’avoir des compétences relatives à
+lecteur
+Transact
+Pour
+Ce livre  de mieux
+            SQL
+       exploiter et
+          s’adresse  comprendre
+                    donc
+                  parfaitement      etdifférentes
+                            du langage
+                                  les
+                       particulièrementexploiter
+                                         SQL
+                                          à touteestles  différentes
+                                                     souhaitable.
+                                                      instructions
+                                                      personne       instructions
+                                                                    Cette
+                                                                    présentes
+                                                                 désirant           Transact
+                                                                            connaissance
+                                                                                 dans
+                                                                             appréhender    du SQL  présentées
+                                                                                               Transact
+                                                                                      cetl’administration
+                                                                                           ouvrage,   uneSQL      tout au
+                                                                                                             depermettra
+                                                                                                          connaissance
+                                                                                                                 bases     au
+                                                                                                                        de du
+long dede
+lecteur
+Transact
+données ce
+         aulivre.
+               et D’autre
+           mieux
+         SQL       comprendre
+                  donc
+             travers de dupart,
+                        SQL     cette
+                             Server.  connaissance
+                                 et exploiter
+                           langage   SQL   estles
+                                      Il n’est pas     permettra
+                                                  différentes
+                                               souhaitable. Cette
+                                                   nécessaire     également
+                                                              instructions
+                                                                d’avoir       de mieux
+                                                                        des Transact
+                                                                   connaissance
+                                                                            compétencescomprendre
+                                                                                  du SQL présentées
+                                                                                     Transact
+                                                                                         relatives comment
+                                                                                                     tout au au
+                                                                                               SQLàpermettra
+peuvent
+long dede
+lecteur  être
+        ce    utilisées
+           livre.
+           mieux        lespart,
+                  D’autre   données
+                   comprendre    cette et, bienles
+                                                entendu,
+                                       connaissance
+                                  et exploiter            de faire
+                                                        permettra
+                                                   différentes     les bons choix
+                                                                   également
+                                                               instructions       en termes
+                                                                              de mieux
+                                                                            Transact  SQL   d’administration.
+                                                                                        comprendre
+                                                                                          présentées tout au Il
+                                                                                                   comment
+faut
+long donc
+peuvent
+     de cebien
+         être   savoir
+              utilisées
+           livre.       comment
+                        lespart,
+                  D’autre   donnéessont
+                                 cette et,utilisées
+                                       connaissance les données
+                                           bien entendu,  de faireprésentes
+                                                        permettra  les
+                                                                   égalementdans
+                                                                       bons choix la
+                                                                                  enbase pour
+                                                                                     termes
+                                                                              de mieux        les administrer
+                                                                                        comprendre  commentIlau
+                                                                                            d’administration.
+mieux.
+faut doncêtre
+peuvent   bien  savoir comment
+              utilisées          sont
+                        les données et,utilisées les données
+                                        bien entendu,  de faireprésentes dans la
+                                                                les bons choix enbase pour
+                                                                                  termes   les administrer Ilau
+                                                                                         d’administration.
+mieux.
+faut donc bien savoir comment sont utilisées les données présentes dans la base pour les administrer au
+Après
+mieux.avoir détaillé les choix possibles lors de l’installation, les possibilités offertes en termes de
+stockage, dedétaillé
+Après avoir  sécurité,
+                     lesde sauvegarde,
+                         choix possiblesdelors
+                                            restauration,  de tolérances
+                                               de l’installation,         de pannes
+                                                                  les possibilités     et deen
+                                                                                   offertes  répartition
+                                                                                               termes de des
+données sont
+stockage,
+Après avoir   présentées.
+          dedétaillé
+             sécurité,
+                     lesde  Parpossibles
+                                la suite,de
+                           sauvegarde,
+                         choix           un  chapitre  ouvre
+                                            restauration,
+                                          lors             dedes
+                                               de l’installation,  pistes
+                                                               tolérances
+                                                                  les     vers l’optimisation
+                                                                           de pannes
+                                                                      possibilités     et deen
+                                                                                   offertes    du serveur.
+                                                                                             répartition
+                                                                                                termes dedes
+données
+stockage,sont présentées.
+          de sécurité,     Par la suite,de
+                       de sauvegarde,   unrestauration,
+                                           chapitre ouvre
+                                                        dedes  pistes vers
+                                                           tolérances      l’optimisation
+                                                                       de pannes           du serveur.
+                                                                                   et de répartition des
+données sont présentées. Par la suite, un chapitre ouvre des pistes vers l’optimisation du serveur.
+
+
+
+
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                  -1-
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                  -1-
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                  -1-
+
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                  -1-
+Présentation de SQL Server
+Le but de ceComprendre
+             chapitre estlade
+            Présenter
+                               présenter
+                             notion
+                      les composants
+                      l’architecture
+                                          SQL Server
+                                     de SGBDR
+                                          de SQLetServer
+                                                        dans de
+                                                    le mode
+                                      d’administration    etde
+                                                          et
+                                                               sa fonctionnement
+                                                                  globalité et d’acquérir
+                                                              lesprogrammation.
+                                                                                             un aperçu de SQL Server
+                                                                                      client/serveur.
+                                                                  plates-formes d’exécution.
+Présentation de SQL Server
+            Présenter
+            Comprendre la notion de SGBDR et le mode de fonctionnement client/serveur.SQL.
+dans son ensemble,   àla notion
+                        savoir  : de
+            Présenter l’architecture
+                      les composants
+                                     base  de  données
+                                          de SQL Serveret
+                                      d’administration
+                                                         et  les
+                                                          etde
+                                                                 bases  installées
+                                                              lesprogrammation.
+                                                                                     sur  le
+                                                                  plates-formes d’exécution.
+                                                                                             serveur
+
+Présentation de SQL Server
+SQL Server
+Le but
+            Présenter la notion de base
+            Présenter
+            Présenter
+       de ceComprendre
+            est
+             chapitre
+            Présenter
+                      les composants
+                      l’architecture
+                un SGBDR  lade
+                             notion
+                      estnotion
+                      la          de de
+                             (système
+                               présenter
+                                     base
+                                           de données et les
+                                          de SQL Serveret
+                                      d’administration
+                                        SGBDR
+                                        deSQL
+                                           de    et le
+                                           gestion
+                                                Server
+                                               données
+                                                          etde
+                                                     demode
+                                                        base
+                                                        dans
+                                                         et lesde
+                                                                 bases installées sur le serveur SQL.
+                                                              lesprogrammation.
+                                                                  plates-formes d’exécution.
+                                                                  fonctionnement
+                                                               debases
+                                                               sa  données
+                                                                  globalité           client/serveur.
+                                                                             relationnelle)
+                                                                            et d’acquérir
+                                                                        installées   sur      entièrement
+                                                                                             un aperçu
+                                                                                          le serveur SQL.de intégré  à
+                                                                                                            SQL Server
+Présentation
+SQL
+dansServer
+Windows,
+     son
+Le but
+maximum
+          ce
+          ce
+            Présenter
+            est
+              quiun
+       de ensemble, SGBDR
+                  autorise
+            Présenter
+             chapitre
+         dequi
+Windows, ce
+                      lasavoir
+                      est
+                      les
+            possibilités.
+                              de SQL Server
+                     àl’architecture
+                             (système
+                            de
+                         notion
+                            de
+                                      d’administration
+                                        dede
+                               nombreuses
+                                : de base
+                               présenter
+                           composants      gestion
+                                           de
+                                          SQL  données
+                                             SQLServer
+                                                  Server
+                                                          et de
+                                                     de dans
+                                                        base
+                                              simplifications  de
+                                                         etetles
+                                                               sa
+                                                              les
+                                                                 programmation.
+                                                                 audonnées
+                                                                    niveau
+                                                                 bases       relationnelle)
+                                                                            de
+                                                                        installées
+                                                                  globalité et
+                                                                  plates-formes               entièrement
+                                                                                l’administration,
+                                                                                     sur le serveur
+                                                                               d’acquérir    un
+                                                                                    d’exécution.    tout
+                                                                                                     SQL.
+                                                                                                aperçu
+               autorise de nombreuses simplifications au niveau de l’administration, tout en offrant un
+                                                                                                         en intégré
+                                                                                                         de  offrant
+                                                                                                            SQL      à
+                                                                                                                     un
+                                                                                                                  Server
+SQL Server
+Le but
+dans      cePrésenter
+            est
+       de ensemble,
+     son     chapitreàla
+                un SGBDR
+                      estnotion
+                           de
+                        savoir  : de base
+                             (système
+                               présenter   de
+                                        deSQL données
+                                           gestion
+                                               Server   et les
+                                                    de dans
+                                                       base  debases
+                                                             sa        installées
+                                                                 données
+                                                                globalité          sur le serveur
+                                                                           relationnelle)
+                                                                           et d’acquérir           SQL.
+                                                                                            entièrement
+                                                                                           un aperçu   de intégré  à
+                                                                                                          SQL Server
+            Présenter
+            Comprendrel’architecture
+                          la notion ded’administration
+                                        SGBDR et le mode et de
+                                                             deprogrammation.
+                                                                fonctionnement client/serveur.
+maximum
+SQL
+dansServer
+Windows,   de possibilités.
+          ceest
+              quiun
+     son ensemble,  SGBDR
+                  autorise
+                     à savoir(système
+                            de nombreuses
+                                :       de gestion  de base de
+                                             simplifications   audonnées   relationnelle)
+                                                                   niveau de                entièrement
+                                                                              l’administration,   tout en intégré
+                                                                                                           offrant à
+                                                                                                                   un
+Le but de ce
+SQL Serverce
+maximum
+Windows,    Présenter
+             chapitre
+            Comprendre
+            Présenter
+            est
+           de   un    la
+                      est
+                      lesnotion
+                    SGBDRde
+              possibilités.
+              qui autorise de
+                          la      de
+                           composants
+                             (systèmebase
+                               présenter
+                             notion  de    de
+                                          SQL
+                                        SGBDR
+                                         de   données
+                                            SQLServer
+                                                et
+                                        de gestion
+                               nombreuses          le   et
+                                                       dans
+                                                      mode
+                                                 Server  etles
+                                                             sa
+                                                             de
+                                                            les
+                                                    de base de
+                                             simplifications   bases   installées
+                                                                globalité  et
+                                                                fonctionnement
+                                                                 plates-formes
+                                                               audonnées           sur
+                                                                              d’acquérirle serveur
+                                                                                           un
+                                                                                    client/serveur.
+                                                                                  d’exécution.
+                                                                           relationnelle)
+                                                                   niveau de                       SQL.
+                                                                                              aperçu
+                                                                                            entièrement
+                                                                              l’administration,        de SQL   Server
+                                                                                                  tout en intégré
+                                                                                                           offrant à
+                                                                                                                   un
+dans  son ensemble,
+maximum
+Windows,    Comprendre
+            de
+           ce          à savoir
+               possibilités.
+              qui  autorise   lade   :
+                                  notion   de SGBDR
+                                    nombreuses           et le mode deau
+                                                      simplifications       fonctionnement         client/serveur.
+                                                                               niveau de l’administration,
+            Présenter    les composants
+                         l’architecture         de SQL     Serveret
+                                            d’administration       etde lesprogrammation.
+                                                                             plates-formes       d’exécution. tout en offrant un
+1. Qu’est-ce qu’un SGBDR ?
+SQL  Server
+maximum de   est un  SGBDR
+               possibilités.
+            Présenter
+                                  (système
+                         les composants
+                                              de  gestion    de
+                                                de SQL Serveret
+                                                                 base
+                                                                   etde
+                                                                         de  données
+                                                                        lesprogrammation.
+                                                                                          relationnelle)
+                                                                             plates-formes d’exécution.
+                                                                                                            entièrement intégré à
+1. Qu’est-ce qu’un SGBDR ?
+            Comprendre
+            Présenter    l’architecture
+                          la  la  notion
+                              notion    de  d’administration
+                                           de SGBDR
+                                           base   de     et le
+                                                       données mode
+                                                                  et  lesde fonctionnement
+                                                                           bases    installées
+Windows, ce qui autorise de nombreuses simplifications au niveau de l’administration, tout         client/serveur.
+                                                                                                  sur  le serveur  SQL. en offrant un
+            Présenter    l’architecture     d’administration       et   de programmation.
+1. Qu’est-ce qu’un SGBDR ?
+maximum de
+SQL  Server est
+               possibilités.
+            Présenter
+             est un
+                 un SGBDR
+                          la notion
+                         les            de basede
+                               composants
+                     système(système
+                                   de gestion
+                                                  deSQL
+                                                 de
+                                                       données
+                                                           Serveretetles
+                                                      base de    données
+                                                                        lesbases    installéesd’exécution.
+                                                                             plates-formes
+                                                                              relationnelle
+                                                                                                  sur le serveur SQL.
+                                                                                                (SGBDR), entièrement
+                                                                                                            ce qui lui confère une
+SQL Server  Présenter la notion de base de données et les bases installées sur le serveur SQL. intégré à
+                                              de  gestion    de  base    de  données      relationnelle)
+1. Qu’est-ce qu’un SGBDR ?
+très
+SQL  grande Présenter
+             capacité
+     Server est  un      l’architecture
+                         à gérerde
+                     système                d’administration
+                                    lesgestion
+                                          donnéesde tout
+                                                      baseen       et   de
+                                                             deconservant
+                                                                 données   programmation.
+                                                                                leur intégrité
+                                                                              relationnelle       et leur cohérence.
+                                                                                                (SGBDR),    ce qui  lui en
+                                                                                                                        confère  une
+Windows,
+SQL Serverceest
+              quiunautorise
+                     SGBDRde        nombreuses        simplifications      audonnées
+                                                                               niveau    de  l’administration,    tout      offrant un
+1. Qu’est-ce qu’un SGBDR ?
+très grande  capacité    à   gérer
+                                  (système
+                                    les
+                                              de gestion
+                                          données     tout en
+                                                             de base de
+                                                               conservant       leur
+                                                                                          relationnelle)
+                                                                                      intégrité   et leur
+                                                                                                            entièrement
+                                                                                                           cohérence.
+                                                                                                                           intégré  à
+SQL         Présenter
+     Serverceest un       la notion
+                     système       de   de basede
+                                        gestion   debase
+                                                       données
+                                                             de   et les bases      installées    sur le serveur   SQL.
+maximum
+SQL  Server
+Windows,
+SQL Server
+            de possibilités.
+             est
+              qui
+             est un  SGBDR
+                   autorise
+                 chargé     : de  (système
+                                    nombreusesde gestion     de données
+                                                                 base de
+                                                      simplifications         relationnelle
+                                                                           audonnées
+                                                                               niveau de        (SGBDR),
+                                                                                          relationnelle)    ce qui  lui en
+                                                                                                            entièrement
+                                                                                             l’administration,    tout  confère  une
+                                                                                                                           intégré
+                                                                                                                            offrant à
+                                                                                                                                    un
+1. Qu’est-ce qu’un SGBDR ?
+très
+SQL  grande
+     Server
+maximum
+Windows,
+SQL Serverce
+             capacité
+             est
+            de   un      à
+                     système
+               possibilités.
+              qui
+             est   autorise
+                 chargé
+                             gérer  les
+                                   de     données
+                                        gestion  de   tout
+                                                      base endeconservant
+                                                                 données        leur  intégrité
+                                                                              relationnelle       et leur
+                                                                                                (SGBDR),   cohérence.
+                                                                                                            ce
+                            : de nombreuses simplifications au niveau de l’administration, tout en offrant un
+                                                                                                               qui  lui confère  une
+SQL
+très Server
+     grande
+maximum de   est un
+             capacitéSGBDR
+                     système
+                         à
+            de possibilités.
+                stocker les  gérer(système
+                                   de
+                                    lesgestion
+                                 données,     dede
+                                          données gestion
+                                                      baseen
+                                                      tout       base de données
+                                                             deconservant
+                                                                 données                  relationnelle)
+                                                                              relationnelle
+                                                                                leur intégrité  (SGBDR),    entièrement    intégré
+                                                                                                            ce qui lui confère
+                                                                                                  et leur cohérence.             uneà
+SQL
+très Server
+Windows,
+     grandeceest
+              quichargé
+                   autorise
+             capacité       :
+                         àles   de
+                             gérer  nombreuses
+                                    les données tout  simplifications
+                                                           en conservant   au niveau     de l’administration,
+                                                                                leur intégrité                    tout en offrant un
+                                                                                                  et leur cohérence.
+            de
+            de  stocker
+                vérifier  les    données,
+                                contraintes    d’intégrité   définies,
+1. Qu’est-ce qu’un SGBDR ?
+SQL  Server  est un  système
+                 chargé
+maximum de possibilités.    :      de   gestion  de   base   de  données      relationnelle     (SGBDR),    ce qui  lui confère une
+très grande de  stocker
+                vérifier
+                 chargéàles
+             capacité      les   données,
+                                contraintes
+                            :gérer  les donnéesd’intégrité
+                                                      tout endéfinies,
+                                                               conservant
+SQL  Serverdeest
+1. Qu’est-ce qu’un SGBDR ?
+                garantir    la  cohérence     des    données    qu’il stocke,leur mêmeintégrité
+                                                                                           en cas et de
+                                                                                                     leurpanne
+                                                                                                           cohérence.
+                                                                                                                 (arrêt brutal) du
+            de
+            de  stocker
+                vérifier   les
+                          les    données,
+                                contraintes    d’intégrité   définies,
+1. Qu’est-ce qu’un SGBDR ?
+SQL Serverde
+            système,
+                garantir la cohérence des données qu’il stocke, même en cas de panne (arrêt brutal) du
+             eststocker
+                 chargé
+                 un système : données,
+                           les     de gestion de base de données relationnelle (SGBDR), ce qui lui confère une
+            de  vérifier
+            système,
+            de            les
+                garantirles     contraintes
+                            larelations
+                                cohérence      d’intégrité
+                                              des    données définies,
+                                                                qu’il   stocke,parmêmeutilisateurs.
+                                                                                           en cas de panne (arrêt brutal) du
+très grande d’assurer
+             capacité    à   gérer  les    entre
+                                          données  les  données
+                                                      tout en      définies
+                                                               conservant       leurles
+                                                                                      intégrité   et leur cohérence.
+1. Qu’est-ce qu’un SGBDR ?
+SQL Serverde estvérifier
+                 un système
+            système,
+            de
+                          les
+                garantirles
+            d’assurer
+                stocker
+                                   de gestion
+                                contraintes
+                            larelations
+                           les  cohérence
+                                 données,entre
+                                                 de base de
+                                               d’intégrité
+                                              desles données
+                                                        données
+                                                                 données relationnelle
+                                                             définies,
+                                                                qu’il   stocke,par
+                                                                   définies       même
+                                                                                                (SGBDR),    ce qui lui confère une
+                                                                                           en cas de panne (arrêt brutal) du
+                                                                                     les utilisateurs.
+SQL grande
+très Server est  un système
+             capacité    à gérerde  lesgestion
+                                          donnéesde tout
+                                                      baseen deconservant
+                                                                 données relationnelle
+                                                                                leur intégrité  (SGBDR),    ce qui lui confère une
+                                                                                                  et leur cohérence.
+Ce
+SQLproduit  système,
+            de
+     Serverest  garantir
+                complètement
+             estvérifier
+                 chargéles  la  cohérence
+                            : relationsintégrédes    données
+                                               à Windows        qu’il
+                                                               et ce   àstocke,   même
+                                                                          plusieurs        en cas
+                                                                                       niveaux    : de panne (arrêt brutal) du
+très granded’assurer
+             capacité les
+            de           à gérercontraintesentre
+                                    les données    les  données
+                                               d’intégrité
+                                                      tout         définies
+                                                           endéfinies,
+                                                               conservant       par
+                                                                                leurles   utilisateurs.
+                                                                                      intégrité   et leur cohérence.
+Ce          système,
+SQLproduit
+     Serverest
+             estcomplètement
+                 un système
+            d’assurer
+                 chargé  les       deintégré
+                            : relations gestionà de
+                                           entre  Windows
+                                                   lesbase   deetdonnées
+                                                        données   ce   à plusieurs
+                                                                   définies            niveaux
+                                                                              relationnelle
+                                                                                par les           :
+                                                                                                (SGBDR),
+                                                                                          utilisateurs.     ce qui lui confère une
+            de  garantir les
+            Observateur
+            de stocker      lad’événements
+                                cohérence
+                                 données, des    : ledonnées    qu’ilapplications
+                                                       journal des      stocke, même    esten   cas de
+                                                                                             utilisé pourpanne   (arrêt brutal)
+                                                                                                            consigner            du
+                                                                                                                         les erreurs
+trèsproduit
+Ce
+SQL  grande  capacité
+            d’assurer
+     Serverest
+             est         à :gérer
+                         les
+                complètement
+                 chargé             les
+                               relations  données
+                                           entre
+                                       intégré     lestout
+                                               à Windows   en et
+                                                        donnéesconservant
+                                                                   définies
+                                                                  ce            leurles
+                                                                                par
+                                                                       à plusieurs    intégrité   et
+                                                                                                  : leur cohérence.
+                                                                                          utilisateurs.
+                                                                                       niveaux
+            système, pard’événements
+            générées
+            Observateur
+            de vérifier
+Ce produit est  stocker    lesSQL
+                          les
+                complètement
+                                      Server. La: le
+                                 données,
+                                contraintes
+                                                    gestion
+                                                       journaldes
+                                       intégré d’intégrité
+                                                                deserreurs
+                                               à Windowsdéfinies,
+                                                                               est centralisée
+                                                                     applications       est utilisépar
+                                                               et ce à plusieurs niveaux :
+                                                                                                     pourWindows,
+                                                                                                            consignerce qui  facilite le
+                                                                                                                         les erreurs
+SQL         diagnostic.
+            générées
+            d’assurer
+     Serverest
+             eststocker
+            de   chargé
+            Observateur par
+                         les   SQL    Server.
+                               relations
+                            : d’événements
+                           les   données,      La: les
+                                           entre    gestion
+                                                   le  journaldes
+                                                        données deserreurs
+                                                                   définies    est
+                                                                                parcentralisée
+                                                                     applications    les            par
+                                                                                          utilisateurs.
+                                                                                        est  utilisé pourWindows,
+                                                                                                            consignerce qui  facilite le
+                                                                                                                         les erreurs
+Ce produit      complètement
+            de vérifier
+                garantir  les          intégré
+                            la contraintes
+                                cohérence      à Windows
+                                               d’intégrité
+                                              des    données   et ce
+                                                             définies,
+                                                                qu’il  àstocke,
+                                                                          plusieurs
+                                                                                  même niveaux
+                                                                                           en cas : de   panne (arrêt brutal) du
+            diagnostic.
+            générées
+            Observateur pard’événements
+                               SQL Server. La: le   gestion
+                                                       journaldes
+                                                                deserreurs     est centralisée
+                                                                     applications       est utilisépar
+                                                                                                     pourWindows,
+                                                                                                            consignerce qui  facilite le
+                                                                                                                         les erreurs
+            de vérifier les contraintes d’intégrité définies,
+            système,
+            de
+Ce produit est  garantir
+                stocker     la
+                           les
+                complètement    cohérence
+                                 données,     des
+                                       intégré La    données
+                                               à:Windows        qu’il
+                                                               et ce    stocke,
+                                                                       à plusieursmême     en
+                                                                                       niveaux  cas  de
+                                                                                                  : par  panne   (arrêt  brutal) du
+            diagnostic.
+            générées
+            Observateur pard’événements
+                               SQL Server.          gestion
+                                                   le  journaldes
+                                                                deserreurs     est centralisée
+                                                                     applications       est utilisé  pourWindows,
+                                                                                                            consignerce qui  facilite le
+                                                                                                                         les erreurs
+            système,
+            de  garantirles
+            d’assurer       la cohérence      desles données    qu’il stocke,par  même     en cas de panne (arrêt brutal) du
+            diagnostic.
+            générées
+            de vérifierparles relations
+                               SQL         entre
+                                      Server.
+                                contraintes             données
+                                               La gestion
+                                               d’intégrité    des définies           les utilisateurs.
+                                                                   erreurs est centralisée
+                                                             définies,                              par Windows, ce qui facilite le
+            système,
+            Observateur
+            d’assurer lesd’événements
+            diagnostic.        relations entre: lesle journal
+                                                        données desdéfinies
+                                                                     applications
+                                                                                par lesest   utilisé pour consigner les erreurs
+                                                                                          utilisateurs.
+            de garantir la cohérence des données qu’il stocke, même en cas de panne (arrêt brutal) du
+            générées
+Ce produit est
+            d’assurer   par
+                complètement   SQL Server.
+                         les relations intégré La   gestion
+                                               à Windows
+                                           entre   les        des
+                                                        données    erreurs
+                                                               et ce           est
+                                                                                parcentralisée
+                                                                       à plusieurs
+                                                                   définies            niveaux
+                                                                                     les          : par Windows, ce qui facilite le
+                                                                                          utilisateurs.
+            système,
+            diagnostic.
+Ce produit est  complètement intégré à Windows et ce à plusieurs niveaux :
+            Observateur
+            d’assurer lesd’événements
+                               relations entre: lesle journal
+                                                        données desdéfinies
+                                                                     applications
+                                                                                par lesest   utilisé pour consigner les erreurs
+                                                                                          utilisateurs.
+Ce produit est complètement intégré à Windows et ce à plusieurs niveaux :
+            générées
+            Observateur pard’événements
+                               SQL Server. La: le   gestion
+                                                       journaldes
+                                                                deserreurs     est centralisée
+                                                                     applications       est utilisépar
+                                                                                                     pourWindows,
+                                                                                                            consignerce qui  facilite le
+                                                                                                                         les erreurs
+           diagnostic.
+Ce produit est complètement
+           générées          intégré La
+                    pard’événements
+           Observateur   SQL Server.  à:Windows
+                                          gestion
+                                         le         et
+                                            journaldes ce
+                                                     des   à plusieurs
+                                                        erreurs        niveaux
+                                                                 est centralisée
+                                                          applications          : par
+                                                                       est utilisé    Windows,
+                                                                                   pour        ce qui
+                                                                                        consigner     facilite le
+                                                                                                  les erreurs
+                 © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                                -1-
+           diagnostic.
+           générées par SQL Server. La gestion des erreurs est centralisée par Windows, ce qui facilite le
+                 © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR
+           Observateur                                                                                                                     -1-
+           diagnostic. d’événements : le journal des applications est utilisé pour consigner les erreurs
+                 © Editions
+           générées par SQLENI  - TousLadroits
+                             Server.           réservés
+                                          gestion        - Copieest
+                                                   des erreurs   personnelle  de Pauline
+                                                                     centralisée         PAOURce qui facilite le
+                                                                                  par Windows,                                             -1-
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR
+              diagnostic.                                                                                                                  -1-
+                    © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                             -1-
+
+                      © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                           -1-
+
+
+
+                      © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                           -1-
+                      © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                           -1-
+                      © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                           -1-
+
+                      © Editions ENI - Tous droits réservés - Copie personnelle de Pauline PAOUR                                           -1-
+             Analyseur de performances : par l’ajout de nouveaux compteurs, il est facile de détecter les
+             goulots d’étranglement
+             Analyseur              et de: par
+                        de performances    mieux   réagir,
+                                               l’ajout de pour évitercompteurs,
+                                                           nouveaux   ces problèmes.
+                                                                                il estOn utilise
+                                                                                      facile     toute la les
+                                                                                             de détecter
+             puissance
+             goulots
+             Analyseur  de performances
+                        de l’Analyseur
+                     d’étranglement  etde
+                                        de:performances,
+                                            mieux
+                                            par     réagir,
+                                                l’ajout      et il est
+                                                        de pour
+                                                            nouveaux   possible
+                                                                   éviter        au sein
+                                                                          ces problèmes.
+                                                                         compteurs,      duOn
+                                                                                     il est  même
+                                                                                            facile deoutil
+                                                                                               utilise     dela
+                                                                                                       toute  poser
+                                                                                                       détecter  les
+             des compteurs
+             puissance  de   sur SQL Server
+                           l’Analyseur de    et  sur  Windows
+                                           performances,     et ilet ainsi
+                                                                   est     d’être
+                                                                       possible   à
+                                                                                 au même
+                                                                                    sein dude détecter
+                                                                                             même    outil
+             goulots d’étranglement et de mieux réagir, pour éviter ces problèmes. On utilise toute la   le vrai
+                                                                                                           de poser
+             problème.
+             des compteurs
+             puissance      sur SQL Server
+                       de l’Analyseur       et sur Windows
+                                      de performances,   et ilet ainsi
+                                                               est      d’êtreau
+                                                                   possible    à même
+                                                                                  sein dudemême
+                                                                                            détecter
+                                                                                                 outillede
+                                                                                                         vrai
+                                                                                                           poser
+             problème.
+             des compteurs
+             Traitements    sur SQL: SQL
+                         parallèles  Server et surest
+                                         Server    Windows
+                                                      capableetdeainsi
+                                                                  tirer d’être
+                                                                        profit àdes
+                                                                                 même    de détecter le vrai
+                                                                                    architectures
+             problème.
+             mutiprocesseurs.    Chaque
+             Traitements parallèles       instance
+                                      : SQL  Server SQL  Server dispose
+                                                    est capable             de sondes
+                                                                   de tirer profit  propre processus d’exécution et
+                                                                                       architectures
+             des threads Windows
+             mutiprocesseurs.        ou
+                                 Chaque  bien des fibres
+                                          instance  SQL  (si l’option
+                                                         Server        est activée)
+                                                                  dispose   de sondessont
+                                                                                    propreexécutés
+                                                                                           processusafind’exécutionPauline
+                                                                                                         d’exploiter et    PAOUR
+             Traitements   parallèles : SQL  Server est capable    de tirer profit     architectures
+             au
+             desmieux  l’architecture
+                 threads  Windows    oumatérielle
+                                         bien des disponible.
+                                                  fibres         Chaque
+                                                         (si l’option  estinstance
+                                                                            activée)                               Pauline PAOUR
+             mutiprocesseurs.    Chaque   instance  SQL Server    dispose   de son SQL
+                                                                                     sontServer
+                                                                                    propre      exécute
+                                                                                          exécutés
+                                                                                           processus      toujours et
+                                                                                                    afind’exécution
+                                                                                                         d’exploiter
+             plusieurs
+             au
+             desmieux  threads
+                 threads        Windows.
+                       l’architecture
+                          Windows    ou  bienPour
+                                              desprendre
+                                       matérielle fibres (sienl’option
+                                                  disponible.   charge
+                                                                 Chaque tous
+                                                                       est    les processeurs
+                                                                          instance
+                                                                            activée)SQL
+                                                                                     sontServerprésents
+                                                                                                exécute
+                                                                                          exécutés        sur le Pauline PAOUR
+                                                                                                          toujours
+                                                                                                    afin d’exploiter
+             système,
+             au mieux le
+             plusieurs    paramètre
+                       threads
+                       l’architecture de
+                                Windows. configuration
+                                       matérielle       max
+                                             Pour prendre  en degree
+                                                  disponible.    Chaqueof
+                                                                charge     parallelism
+                                                                        tous
+                                                                          instance  SQLdoit
+                                                                              les processeursconserver
+                                                                                         Server exécutelatoujours
+                                                                                               présents    valeur
+                                                                                                          sur le 0. Il
+             s’agit de la
+             système,
+             plusieurs  le  valeur
+                         threads   par défaut.
+                            paramètre
+                                   Windows.    Pourprendre
+                                             Pour   empêcher
+                                        de configuration max   la génération
+                                                            en degree
+                                                               charge  of parallelism
+                                                                        tous   deprocesseurs
+                                                                             les  plan d’exécution parallèle,
+                                                                                       doit conserver
+                                                                                              présentslasur leil suffit
+                                                                                                         valeur   0. Il
+             s’agit de la
+             d’affecter
+             système,   lelavaleur
+                             valeurpar
+                                    1 àdéfaut.
+                            paramètre   de     Pour empêcher
+                                        ce configuration
+                                           paramètre.  Enfin
+                                                         max   la
+                                                                luigénération
+                                                             endegree
+                                                                    affectant  de plan
+                                                                              une
+                                                                       of parallelism  d’exécution
+                                                                                   valeur
+                                                                                       doitcompriseparallèle,
+                                                                                                    entre
+                                                                                            conserver     2 etille
+                                                                                                      la valeur  suffit
+                                                                                                                  0. Il
+             nombre
+             s’agit dede
+             d’affecter  laprocesseurs,
+                            valeurpar
+                       lasous
+                           valeur      ceilparamètre.
+                                   1 àdéfaut.est possible   de limiter
+                                                          Enfin enla    le degré de
+                                                                    luigénération
+                                                                        affectant  deparallélisme.
+                                                                                   une  valeur        La valeur
+                                                                                                comprise    entremaximale
+                                                                                                                   2 etille
+             agrégées          forme de   cubePour     empêcher
+                                                 multidimensionnel       dans un but  plan
+                                                                                      d’aide d’exécution   parallèle,
+                                                                                               à la décision,             suffit
+                                                                                                               par exemple.
+             supportée
+             nombre   de
+             d’affecter   par ce paramètre
+                           processeurs,
+                         la valeur 1 àde  il
+                                       cedans  est
+                                             est   64.
+                                                 possible
+                                            paramètre.      de
+                                                          Enfinlimiter
+                                                                en lui  le degré
+                                                                        affectant de parallélisme.
+                                                                                   uned’aide
+                                                                                        valeur        La valeur   maximale
+             agrégées
+             Les données sous  forme
+                             contenues    cube   multidimensionnel
+                                                 des bases    OLAP   sontdans  un but
+                                                                            rechargées         àcomprise   àentre
+                                                                                                 la décision,
+                                                                                         régulièrement         par2exemple.
+                                                                                                             partir  et le
+                                                                                                                    de
+             supportée
+             nombre   de  par ce paramètre
+                           processeurs,        est
+                                          ilcapable64.
+                                             est base
+                                                 possible   deOLAP
+                                                               limiter  le
+             Sécurité
+             données
+             agrégées
+             Les      :contenues
+                 données SQL
+                         sous Server  est
+                               formedans
+                             contenues      une
+                                      de dans
+                                          cube       de  s’appuyer
+                                                       OLTP.   Ce
+                                                 multidimensionnel
+                                                 des bases         type
+                                                                     sontdedegré
+                                                                         dans  un de
+                                                                     intégralement
+                                                                             bases   parallélisme.
+                                                                                      sur
+                                                                                    est
+                                                                                  but
+                                                                            rechargées     la sécurité
+                                                                                        géré
+                                                                                      d’aide  par     La valeur
+                                                                                                        gérée
+                                                                                               à laledécision,
+                                                                                         régulièrementservice     maximale
+                                                                                                                par
+                                                                                                               SSAS
+                                                                                                           à partir de(SQL
+                                                                                                                    exemple.
+             supportée
+             Windows,
+             Sécurité
+             Server
+             données
+             Les          parcontenues
+                         afin
+                     Analysis
+                 données      ce
+                              de
+                      :contenues
+                         SQL     paramètre
+                                 permettre
+                              Server  est
+                                Service), dans
+                                    dans  qui
+                                            uneest
+                                              aux
+                                           capable
+                                               ne  64.
+                                                   utilisateurs
+                                                     de
+                                                  fait
+                                                 base
+                                                 des   pas
+                                                       OLTP.
+                                                     bases     Cefinaux
+                                                         s’appuyer
+                                                            l’objet
+                                                              OLAP  de
+                                                                   type   derechargées
+                                                                        cet
+                                                                     sontde   ne posséder
+                                                                     intégralement
+                                                                             ouvrage.
+                                                                             bases    sur
+                                                                                    est    laqu’un
+                                                                                        géré  par lenom
+                                                                                              sécurité
+                                                                                         régulièrement    d’utilisateur
+                                                                                                        gérée
+                                                                                                      service   par de(SQL
+                                                                                                               SSAS
+                                                                                                           à partir       et un
+             seul mot
+             Windows,
+             Server
+             données
+             Sécurité  de passe.
+                        afin
+                     Analysis
+                        SQL  de   Néanmoins
+                                permettre
+                              Service
+                      :contenues
+                             Server  ), qui
+                                  dans
+                                    est  uneaux SQL
+                                            nebase
+                                        capablefait  Server
+                                                utilisateurs
+                                                  depas
+                                                    OLTP.    gère
+                                                         l’objet
+                                                            Ce
+                                                      s’appuyer  deson
+                                                              finaux
+                                                                type  depropre
+                                                                    cet
+                                                                     de        système
+                                                                         ne posséder
+                                                                        ouvrage.
+                                                                        bases
+                                                                  intégralementest géré
+                                                                                 sur     de sécurité
+                                                                                     laqu’un
+                                                                                        par  nom
+                                                                                            le       pour
+                                                                                               service
+                                                                                        sécurité gérée  partous
+                                                                                                  d’utilisateur
+                                                                                                       SSAS     lesun
+                                                                                                                et
+                                                                                                             (SQL
+             clients
+             seul mot
+             Server
+             Windows,non
+                       deMicrosoft.
+                          passe.
+                     Analysis
+                        afin      Néanmoins
+                              Service
+                             de      ), qui aux
+                                permettre       SQL
+                                            ne fait  Server
+                                                    pas      gère
+                                                         l’objet
+                                                utilisateurs     deson
+                                                              finaux  depropre
+                                                                    cet        système
+                                                                        ouvrage.
+                                                                         ne posséder     de sécurité
+                                                                                       qu’un         pour touset
+                                                                                             nom d’utilisateur  lesun
+             clients
+             seul motnon
+                       deMicrosoft.
+             Les servicespasse. Néanmoins
+                          Windows   sont misSQL  Server gèrepour
+                                             à contribution  sonexécuter
+                                                                  propre système  de sécurité
+                                                                          les composants      pour tous les
+                                                                                           logiciels
+2. Mode de fonctionnement client/serveur
+             clients non Microsoft.
+             correspondant
+             Les services   au serveur.
+                          Windows   sontLa gestion
+                                         mis       du serveur
+                                             à contribution   (arrêt,
+                                                            pour      démarrage
+                                                                 exécuter       et suspension)
+                                                                          les composants        est facilitée
+                                                                                           logiciels
+2. Mode
+      et  deest fonctionnement
+      correspondant                        client/serveur
+      Lesil services
+                possible
+                       audeserveur.
+                     Windowsprofiter
+                               sontLade
+                                     mistoutes
+                                       gestion les fonctionnalités
+                                               du serveur
+                                         à contribution     (arrêt,
+                                                         pour        associées
+                                                                    démarrage
+                                                               exécuter        aux
+                                                                              et    services
+                                                                                 suspension)
+                                                                        les composants       deest
+                                                                                                 Windows
+                                                                                          logiciels facilitée
+                                                                                                           Pauline PAOUR
+2. Mode   de
+      (démarragefonctionnement
+                    automatique,
+      et il est possible           exécution
+                         de profiter       client/serveur
+                                     de toutesdans  le contexte d’unassociées
+                                               les fonctionnalités    compte d’utilisateur
+                                                                               aux servicesdudedomaine...).
+                                                                                                 Windows
+           correspondant
+Toutes les applications   quiau  serveur.
+                              utilisent    La Server
+                                         SQL  gestionpour
+                                                       du serveur    (arrêt,
+                                                             gérer les       démarrage
+                                                                       données,            et suspension)
+                                                                                   s’appuient               est facilitée
+                                                                                                sur une architecture
+           (démarrage    automatique,     exécution  dans    le contexte  d’un  compte    d’utilisateur du             Pauline PAOUR
+                                                                                                            domaine...).
+           et il L’application
+client/serveur.
+           ActiveestDirectory
+                     possible
+Toutes les applications       :de
+                                lesprofiter
+                               cliente
+                          qui utilisent est
+                                         SQL
+                                    serveursde toutes
+                                            chargée
+                                              Server
+                                              SQL    deleslafonctionnalités
+                                                   etpour
+                                                      leurs  mise
+                                                             gérer en
+                                                                   lesplace
+                                                               propriétés sont associées
+                                                                              de
+                                                                       données,  l’interfaceaux
+                                                                                   s’appuient    services
+                                                                                              utilisateur.
+                                                                                 automatiquementsur  une   de Windows
+                                                                                                           Cette
+                                                                                                         architecture
+                                                                                                       enregistrés dans
+            (démarrage
+client/serveur.
+application
+Toutes      le service
+            Active       automatique,
+                L’application
+             s’exécute
+        les applications      : cliente
+                        généralement
+                          qui utilisent
+                       d’annuaire
+                   Directory             exécution
+                                        est
+                                        sur
+                                        SQL
+                                    Active
+                                les serveurs  SQL etdans
+                                            chargée  de
+                                             plusieurs
+                                              Server pour
+                                            Directory.    la
+                                                          est
+                                                      leurs  le contexte
+                                                             mise
+                                                       Ilpostes
+                                                             gérer  en
+                                                                  clients
+                                                                    les
+                                                                ainsi      d’un
+                                                                        place
+                                                                      possible
+                                                               propriétés        compte
+                                                                              ded’effectuer
+                                                                            sont           d’utilisateur
+                                                                                  l’interface
+                                                                           simultanément.
+                                                                        données,    s’appuient           du
+                                                                                              utilisateur.
+                                                                                              Le
+                                                                                              des
+                                                                                 automatiquement  serveur,
+                                                                                                 sur une    domaine...).
+                                                                                                           Cette
+                                                                                                           quant
+                                                                                                   recherches     à lui,
+                                                                                                          architecture
+                                                                                                                dans
+                                                                                                       enregistrés  dans est
+chargé  de la
+client/serveur.
+application    gestion
+             s’exécute
+            Active
+            le
+            Active      des
+                    Directory
+               service
+                    Directorydonnées,
+                 L’application : cliente
+                         généralement
+                               pour
+                        d’annuaire       etest
+                                             répartit
+                                           sur
+                                      localiser
+                                      Active
+                                 les serveurs     les les
+                                               chargée
+                                                 SQL    etde
+                                                plusieurs   ressources
+                                                       instances
+                                               Directory.  leursla
+                                                                estmise
+                                                             Ilpostes SQL
+                                                                     ainsi  du  serveur
+                                                                          enpossible
+                                                                              place
+                                                                        clients
+                                                                            Server
+                                                                    propriétés      qui
+                                                                                  sont    entre lesdes
+                                                                                    ded’effectuer
+                                                                                        l’interface
+                                                                                 simultanément.     différentes
+                                                                                                    utilisateur.
+                                                                                                    Le
+                                                                                         fonctionnent.
+                                                                                       automatiquement   serveur,  demandes
+                                                                                                                   Cette
+                                                                                                                  quant
+                                                                                                          recherches   dans
+                                                                                                              enregistrés  à lui,
+                                                                                                                             dans est
+                                                                                                                                 Pauline PAOUR
+(requêtes)
+chargé
+application des
+        de la    clients.
+               gestion
+             s’exécute
+            Active
+            le            Les
+                        des
+                    Directory
+               service        règles
+                             données,
+                         généralement  de
+                               pour Active
+                        d’annuaire          gestion
+                                         etsur
+                                      localiser   lesde
+                                             répartit  les
+                                                plusieurs l’entreprise
+                                                            ressources
+                                                             Ilpostes
+                                                       instances
+                                               Directory.             SQL
+                                                                est ainsi  se
+                                                                            durépartissent
+                                                                        clients serveur
+                                                                            Server
+                                                                            possiblequi       entre
+                                                                                          entre
+                                                                                 simultanément.     le client
+                                                                                                lesdes
+                                                                                                    différentes
+                                                                                                    Le
+                                                                                         fonctionnent.
+                                                                                      d’effectuer              et le
+                                                                                                         serveur,
+                                                                                                          recherches serveur.
+                                                                                                                   demandes
+                                                                                                                  quantdansà lui, est
+(requêtes)
+chargé
+SQL Server  des
+        de lapeutclients.
+               gestion
+            Active gérer  Les
+                        des
+                          deux
+                    Directory règles
+                             données,  deetgestion
+                                             répartit
+                                typeslocaliser
+                               pour     de  bases     de
+                                                  lesdelesl’entreprise
+                                                            ressources
+                                                         données
+                                                       instances           se
+                                                                            durépartissent
+                                                                                serveur
+                                                                      différentes
+                                                                      SQL   Server            entre
+                                                                                          entre
+                                                                                    : fonctionnent.
+                                                                                    qui             le client et le
+                                                                                                les différentes      serveur.
+                                                                                                                   demandes
+            agrégées    sous forme    de cube multidimensionnel             dans un   but d’aide à la décision, par exemple.
+(requêtes)  des  clients. Les règles   de   gestion   de  l’entreprise
+SQL Server peut gérer deux types de bases de données différentes :         se  répartissent   entre le  client et le serveur.
+            Les données contenues dans des bases OLAP sont rechargées régulièrement à partir de
+            Les basessousOLTPforme
+                               (OnLine     Transactional       Processingdans) qui correspondent   à àlades  bases par
+                                                                                                                     utilisées   par
+SQL Serveragrégées
+             peut gérer
+            données       deux types
+                       contenues      dedecube
+                                     dans   bases
+                                            une  multidimensionnel
+                                                 basede OLTP.
+                                                         données   Ce différentes  un
+                                                                       type de bases: but
+                                                                                        estd’aide
+                                                                                             géré par   ledécision,
+                                                                                                           service SSAS  exemple.
+                                                                                                                            (SQL
+            les
+            Les
+            Les applications
+                 bases
+                 données OLTP  courantes
+                            contenues         des utilisateurs
+                               (OnLine Transactional                (ERP,
+                                                               Processing   CRM...). Les données àsont
+                                                                             ) qui correspondent        desen   lecture/écriture.
+                                                                                                             bases   utilisées par
+            Server   Analysis Service), dans
+                                           qui nedes
+                                                   faitbases     OLAP
+                                                        pas l’objet     desont
+                                                                            cetrechargées
+                                                                                 ouvrage. régulièrement à partir de
+            les applications
+            Les bases
+            données
+                 bases   OLTP  courantes
+                         OLAP ((OnLine
+                       contenues OnLine       des  utilisateurs
+                                     dansTransactional
+                                            une base OLTP.
+                                            Analytical   Processing (ERP,
+                                                               Processing
+                                                                   Ce type  CRM...).
+                                                                             )de
+                                                                         ) qui qui   Les
+                                                                                 bases     données
+                                                                                   correspondent
+                                                                                        est géré
+                                                                               contiennent    des par sont
+                                                                                                     à des  en  lecture/écriture.
+                                                                                                             basesSSAS
+                                                                                                        le service
+                                                                                                  données            utilisées
+                                                                                                                            (SQL par
+             agrégées
+             Server
+             Les       sous
+             les applications
+                    Analysis
+                  bases OLAP forme  de
+                              courantes
+                              Service   cube
+                                     ), qui
+                               (OnLine      nemultidimensionnel
+                                          des utilisateurs
+                                               fait pas
+                                         Analytical         (ERP,
+                                                        l’objet
+                                                    Processing  de dans
+                                                                   cet
+                                                                ) qui    unLes
+                                                                   CRM...). butdonnées
+                                                                       ouvrage. d’aide
+                                                                      contiennent      à la décision,
+                                                                                         sont
+                                                                                  des données         par exemple.
+                                                                                              en lecture/écriture.
+             Les données contenues dans des bases OLAP sont rechargées régulièrement à partir de
+             Les bases OLAP (OnLine Analytical Processing) qui contiennent des données
+             données contenues dans une base OLTP. Ce type de bases est géré par le service SSAS (SQL
+2. Mode de fonctionnement client/serveur
+             Server Analysis Service), qui ne fait pas l’objet de cet ouvrage.
+2. Mode de fonctionnement client/serveur
+Toutes les applications qui utilisent SQL Server pour gérer les données, s’appuient sur une architecture
+client/serveur. L’application cliente est chargée de la mise en place de l’interface utilisateur. Cette
+2. Mode de fonctionnement client/serveur
+Toutes  les applications
+application              qui utilisent SQL
+             s’exécute généralement         Server pour
+                                       sur plusieurs    gérerclients
+                                                     postes    les données, s’appuient
+                                                                     simultanément. Lesur   une architecture
+                                                                                        serveur,  quant à lui, est
+client/serveur.
+Mode
+chargéde         L’application
+        defonctionnement
+            la gestion          clienteetest
+                            client/serveur
+                       des données,          chargée
+                                          répartit lesde la mise endu
+                                                       ressources     place de l’interface
+                                                                        serveur            utilisateur. Cette
+                                                                                 entre les différentes  demandes
+application
+Mode   de     s’exécute
+          fonctionnementgénéralement     sur
+                            client/serveur    plusieurs postes  clients  simultanément.    Le serveur,  quant
+(requêtes) des clients. Les règles de gestion de l’entreprise se répartissent entre le client et le serveur.  à lui, est
+Toutes
+On  peut
+chargéde
+Mode    les  applications
+         distinguer  trois
+        defonctionnement   qui
+                           cas utilisent
+                                :
+            la gestion des données,      SQL   Server pour  gérer les données,   s’appuient  sur  une architecture
+                                       et répartit les ressources du serveur entre les différentes demandes
+                            client/serveur
+client/serveur.
+On          des L’application
+    peut distinguer
+(requêtes)           troisLes
+                clients.       :cliente
+                           casrègles  deest chargée
+                                         gestion     de la mise en
+                                                  de l’entreprise  seplace  de l’interface
+                                                                      répartissent         utilisateur.
+                                                                                     entre le client et leCette
+                                                                                                           serveur.
+application
+On          Les  règles
+                   ©
+             s’exécute
+    peut distinguer     sont
+                      Editionsentièrement
+                               ENI
+                        généralement
+                     trois cas :    - Tous  implémentées
+                                           droits réservés - sur le
+                                                             Copie  client, appelé
+                                                                    personnelle   dealors client
+                                                                                     Pauline      lourd
+                                                                                              PAOUR
+                                        sur plusieurs postes clients simultanément. Le serveur, quant   . Cette àsolution
+                                                                                                                  lui, est               -2-
+           Les
+chargé de la    règles
+           permet ©de
+             gestion   sont
+                     Editions
+                      des    entièrement
+                       libérerENI
+                           données, Tous   implémentées
+                               des- ressources
+                                          droits
+                                      et répartitau
+                                                  lesniveau
+                                                 réservés   - sur le du
+                                                              Copie
+                                                       ressources    client,
+                                                              du serveur,    appelé
+                                                                            mais
+                                                                     personnelle
+                                                                         serveur  dealors
+                                                                                  les
+                                                                                 entre  lesclient
+                                                                                      problèmes
+                                                                                      Pauline PAOURlourd
+                                                                                                    de mise
+                                                                                            différentes   . demandes
+                                                                                                             Cette solution
+                                                                                                               à jour des                -2-
+           clients
+(requêtes) des     et
+                    dede
+           Les clients.
+                règles
+           permet         développement
+                       sont
+                         Les entièrement
+                       libérer
+                             règles        d’autres
+                                           implémentées
+                               des ressources
+                                     de gestion  au    applications
+                                                  de niveau   sur
+                                                     l’entreprise     se  posent.
+                                                                  le client,
+                                                              du serveur,    appelé
+                                                                            mais  lesalors client
+                                                                                      problèmes    lourd
+                                                                                                    de et .leCette
+                                                                                                       mise        solution
+                                                                                                               à jour des
+                  © Editions  ENI - Tous  droits réservés   - Copiese  répartissent
+                                                                     personnelle      entre
+                                                                                  de PaulinelePAOUR
+                                                                                               client         serveur.                   -2-
+           clients
+           permet  et
+                    dede
+           Les règles     développement
+                       libérer
+                       sont  entièrement   d’autres
+                               des ressources
+                                           définies    applications
+                                                 au niveau
+                                                      sur le serveur, se
+                                                                       le posent.
+                                                              du serveur,   maisest
+                                                                          client  lesalors
+                                                                                      problèmes
+                                                                                           un clientde léger
+                                                                                                       mise .àCette
+                                                                                                                 jour des
+           clients et
+           Les règles de  développement    d’autres    applications   se  posent.
+           solution    sont entièrement
+                     permet   d’obtenir desdéfinies
+                                             clients sur
+                                                      qui le serveur, le
+                                                          possèdent       client
+                                                                        peu  de est alors un client léger. Cette
+             Les règles
+             solution   sont entièrement
+                      permet d’obtenir desdéfinies
+                                           clients sur
+                                                   qui le serveur, le
+                                                       possèdent      client
+                                                                    peu  de est alors un client léger. Cette
+             solution permet d’obtenir des clients qui possèdent peu de
+
